@@ -221,4 +221,3 @@ Example project: <link to your test project repo>
 
 ![Allure overview](docs/images/allure-overview.png)
 ![Test steps with story ID](docs/images/allure-test.png)
-
