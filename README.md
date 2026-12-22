@@ -219,3 +219,6 @@ files in `.github/` are safe to replace if you have not edited them. Do not use 
 Tests generated with `/add-tests` for the Toolshop practice app.
 Example project: <link to your test project repo>
 
+![Allure overview](docs/images/allure-overview.png)
+![Test steps with story ID](docs/images/allure-test.png)
+
